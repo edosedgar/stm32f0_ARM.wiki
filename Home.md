@@ -2,6 +2,6 @@
 
 ## Table of content
 
-| # | Title                                                 | Video         | Slides (Russian) | | Slides (English) | Lab | Doc | Problem |
+| # | Title                                                 | Video         | Slides | Lab | Doc | Problem |
 |:-:| ----------------------------------------------------- |:-------------:|:------:| ---- | ---- | ---- |
-| 0 | Introduction                                          | Link          | [PDF](/edosedgar/stm32f0_ARM/blob/master/slides/00_Introduction.pdf)   |      |      |      |
+| 0 | Introduction                                          | Link          | [eng](/edosedgar/stm32f0_ARM/blob/master/slides/00_Introduction.pdf)   |      |      |      |
