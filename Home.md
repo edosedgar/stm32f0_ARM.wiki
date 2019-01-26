@@ -7,4 +7,4 @@
 | 0 | Introduction                                          | [eng](/edosedgar/stm32f0_ARM/blob/master/slides/00_Introduction.pdf)   |      |      |
 | 1 | Toolchain. Blank project                              | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/01_ToolchainAndTemplate.pdf) | [01_blank](/edosedgar/stm32f0_ARM/blob/master/labs/01_blank) | [Toolchain installation guide](https://github.com/edosedgar/stm32f0_ARM/wiki/Toolchain-installation) | |
 | 2 | Core. Memory map                                      | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/02_Core.Memory_map.pdf)   |      |      |
-| 3 | Clock control. Reset                                  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/03_Clock_control.Reset.pdf | [control_clock](/edosedgar/stm32f0_ARM/blob/master/labs/03_control_clock), [reset](/edosedgar/stm32f0_ARM/blob/master/labs/03_reset) | |
+| 3 | Clock control. Reset                                  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/03_Clock_control.Reset.pdf) | [control_clock](/edosedgar/stm32f0_ARM/blob/master/labs/03_control_clock), [reset](/edosedgar/stm32f0_ARM/blob/master/labs/03_reset) | |
