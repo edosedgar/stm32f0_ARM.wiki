@@ -9,6 +9,16 @@
 | 2 | Core. Memory map                                      | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/02_Core.Memory_map.pdf)   |      |     |
 | 3 | Clock control. Reset                                  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/03_Clock_control.Reset.pdf) | [control_clock](/edosedgar/stm32f0_ARM/blob/master/labs/03_control_clock),<br> [reset](/edosedgar/stm32f0_ARM/blob/master/labs/03_reset) | [STM32CubeMX installation](https://github.com/edosedgar/stm32f0_ARM/wiki/STM32CubeMX-installation) |
 
+## Proper documentation
+
+- Cortex-M0 core description. ARM stock version (both documents are complementary) [pdf](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_gug.pdf) [pdf](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_trm.pdf)
+- Cortex-M0 core description. STMicroelectronics custom version [pdf](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0_pm.pdf)
+- General peripheral description [pdf](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0_pm.pdf)
+- STM32F051-specific information (like pinout) [pdf](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f051_family.pdf)
+- STM32F0Discovery information [pdf](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0discovery.pdf)
+- Low Layer library description [pdf](/edosedgar/stm32f0_ARM/blob/master/docs/cortex-m0_ll.pdf)
+- GDB commands cheat-sheet [pdf](/edosedgar/stm32f0_ARM/blob/master/docs/GDB_commands.pdf)
+
 ## Appendicies or out of scope topics
 
 - Making your own repository for any STM32 MCU from scratch
