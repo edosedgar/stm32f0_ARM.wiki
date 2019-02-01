@@ -13,7 +13,7 @@
 
 - Cortex-M0 core description. ARM stock version (both documents are complementary) [[pdf1]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_gug.pdf) [[pdf2]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_trm.pdf)
 - Cortex-M0 core description. STMicroelectronics custom version [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/smt32f0_pm.pdf)
-- General peripheral description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0_rm.pdf)
+- General peripheral description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0xx_rm.pdf)
 - STM32F051-specific information (like pinout) [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f051_family.pdf)
 - STM32F0Discovery information [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0discovery.pdf)
 - Low Layer library description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_ll.pdf)
