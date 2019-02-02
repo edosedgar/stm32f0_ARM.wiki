@@ -8,7 +8,7 @@
 | 1 | Toolchain. Blank project                              | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/01_ToolchainAndTemplate.pdf) | [blank](/edosedgar/stm32f0_ARM/blob/master/labs/01_blank) | [Toolchain installation guide](https://github.com/edosedgar/stm32f0_ARM/wiki/Toolchain-installation), <br> [Blank project building](https://github.com/edosedgar/stm32f0_ARM/wiki/Blank-project-building) |
 | 2 | Core. Memory map                                      | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/02_Core.Memory_map.pdf)   |      |     |
 | 3 | Clock control. Reset                                  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/03_Clock_control.Reset.pdf) | [control_clock](/edosedgar/stm32f0_ARM/blob/master/labs/03_control_clock),<br> [reset](/edosedgar/stm32f0_ARM/blob/master/labs/03_reset) | [STM32CubeMX installation](https://github.com/edosedgar/stm32f0_ARM/wiki/STM32CubeMX-installation) |
-| 4 | GPIO  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/04_GPIO.pdf) | [gpio](/edosedgar/stm32f0_ARM/blob/master/labs/04_gpio) | |
+| 4 | GPIO  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/04_GPIO.pdf) | [gpio](/edosedgar/stm32f0_ARM/blob/master/labs/04_gpio) | STM32F051-specific information <br> (see [here](https://github.com/edosedgar/stm32f0_ARM/wiki#proper-documentation)) |
 
 ## Proper documentation
 
