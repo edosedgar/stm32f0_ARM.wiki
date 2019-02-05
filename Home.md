@@ -13,11 +13,13 @@
 
 ## Proper documentation
 
-- Cortex-M0 core description. ARM stock version (both documents are complementary) [[pdf1]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_gug.pdf) [[pdf2]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_trm.pdf)
-- Cortex-M0 core description. STMicroelectronics custom version [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/smt32f0_pm.pdf)
+- The full details of the instruction set, programmer's model, and other topics (detailed) [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/armv6m_arm.pdf)
+- Cortex-M0 programmer's model, instruction details and general information about the architecture [[pdf1]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_gug.pdf)
+- The timing information of the processor core, and implementation-related information [[pdf2]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_trm.pdf)
+- STMicroelectronics version of Cortex-M0 core [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/smt32f0_pm.pdf)
 - General peripheral description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0xx_rm.pdf)
 - STM32F051-specific information (like pinout) [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f051_family.pdf)
-- STM32F0Discovery information [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0discovery.pdf)
+- STM32F0Discovery description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0discovery.pdf)
 - Low Layer library description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_ll.pdf)
 - GDB commands cheat-sheet [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/GDB_commands.pdf)
 
