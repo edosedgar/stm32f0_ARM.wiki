@@ -17,7 +17,7 @@
 - Cortex-M0 programmer's model, instruction details and general information about the architecture [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_gug.pdf)
 - The timing information of the processor core, and implementation-related information [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_trm.pdf)
 - STMicroelectronics version of Cortex-M0 core [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/smt32f0_pm.pdf)
-- General peripheral description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0xx_rm.pdf)
+- General description of peripherals within chip  [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0xx_rm.pdf)
 - STM32F051-specific information (like pinout) [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f051_family.pdf)
 - STM32F0Discovery description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0discovery.pdf)
 - Low Layer library description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_ll.pdf)
