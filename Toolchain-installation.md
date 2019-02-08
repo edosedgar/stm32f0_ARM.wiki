@@ -7,11 +7,23 @@ resources and utilities.
 ## Install toolchain prerequisities
 
 Some of the requirements for installing and using this software are:
-- Update the system
-- Installation git
-- Installation autoreconf & libusb
-- Installation cmake
-- Installation gtk
+- Update the system:
+```
+sudo apt update
+```
+optionally:
+```
+sudo apt upgrade
+```
+- Installation git:
+```
+sudo apt install git
+```
+- Installation libusb:
+```
+sudo apt install libusb-1.0-0-dev
+```
+
 
 ## Install toolchain
 
