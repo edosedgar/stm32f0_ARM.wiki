@@ -2,7 +2,7 @@
 
 ## Table of content
 
-| # | Title <br> (link to YouTube video)                    | Slides | Lab | Doc |
+| # | Title <br> (link to video)                    | Slides | Lab | Doc |
 |:-:|:-----------------------------------------------------:|:------:|:---:|:---:|
 | 0 | [Introduction](https://www.youtube.com/watch?v=qruwVBaNRsI)| [eng](/edosedgar/stm32f0_ARM/blob/master/slides/00_Introduction.pdf)   |      |      |
 | 1 | Toolchain. Blank project                              | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/01_ToolchainAndTemplate.pdf) | [blank](/edosedgar/stm32f0_ARM/blob/master/labs/01_blank) | [Toolchain installation guide](https://github.com/edosedgar/stm32f0_ARM/wiki/Toolchain-installation), <br> [Blank project building](https://github.com/edosedgar/stm32f0_ARM/wiki/Blank-project-building) |
