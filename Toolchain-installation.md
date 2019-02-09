@@ -101,27 +101,13 @@ ST boards. On the discovery boards, the programmer is embedded at the
 top. You just need to make sure you plug in your mini-USB cable into the
 center-most port that is labeled ST-Link.
 
-Stlink installation requires cmake, so if you don't have one:
-
-#### Linux
-
-```
-sudo apt-get install cmake
-```
-
-#### MacOS
-
-```
-brew install cmake
-```
-
-Then clone the repository st-link.
+Сlone the repository st-link:
 
 ```
 git clone https://github.com/texane/stlink.git
 ```
 
-Every thing can be built from the top of directory.
+Every thing can be built from the top of directory:
 
 ```
 cd stlink
@@ -129,7 +115,7 @@ make
 cd build/Release
 ```
 
-To install it run the following command with root permission.
+To install it run the following command with root permission:
 
 ```
 sudo make install
