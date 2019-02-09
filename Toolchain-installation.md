@@ -6,24 +6,20 @@ resources and utilities.
 
 ## Install toolchain prerequisities
 
-Some of the requirements for installing and using this software are:
-- Update the system:
+Some of the requirements for installing and using this software are (for Ubuntu):
+- Update the system (optional step):
 ```
-sudo apt update
-```
-optionally:
-```
+sudo apt-get update
 sudo apt upgrade
 ```
 - Installation git:
 ```
-sudo apt install git
+sudo apt-get install git
 ```
 - Installation libusb:
 ```
-sudo apt install libusb-1.0-0-dev
+sudo apt-get install libusb-1.0-0-dev
 ```
-
 
 ## Install toolchain
 
