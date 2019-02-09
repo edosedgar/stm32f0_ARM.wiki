@@ -27,7 +27,7 @@
 
 - Making your own repository for any STM32 MCU from scratch
 - How to handle Vdd, Vss etc? Breaking down pinout
-- Alternative way to program STM32
+- [Alternative way to program STM32](https://github.com/edosedgar/stm32f0_ARM/wiki/Alternative-way-to-program-STM32)
 - Flash memory in a nutshell
 - [Interrupts. Explained](https://github.com/edosedgar/stm32f0_ARM/wiki/Interrupts.-Explained)
 
