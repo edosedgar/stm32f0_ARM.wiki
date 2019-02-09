@@ -135,3 +135,5 @@ In Fedora, st-link software can be installed from repository:
 ```
 sudo yum install stlink
 ```
+
+Dunzo! Welcome aboard!
