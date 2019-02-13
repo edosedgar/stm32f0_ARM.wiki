@@ -20,6 +20,10 @@ sudo apt-get install git
 ```
 sudo apt-get install libusb-1.0-0-dev
 ```
+- Installation cmake:
+```
+sudo apt-get install cmake
+```
 
 ## Install toolchain
 
@@ -101,6 +105,8 @@ ST boards. On the discovery boards, the programmer is embedded at the
 top. You just need to make sure you plug in your mini-USB cable into the
 center-most port that is labeled ST-Link.
 
+#### Linux (Ubuntu)
+
 Сlone the repository st-link:
 
 ```
@@ -128,12 +134,15 @@ thus **Linux** users should move the library manually to the system directory.
 sudo cp libstlink.so.1 /usr/lib/
 ```
 
-In Fedora, st-link software can be installed from repository:
-
 #### Linux (Fedora)
 
 ```
 sudo yum install stlink
+```
+
+##### MacOS
+```
+brew install stlink
 ```
 
 Dunzo! Welcome aboard!
