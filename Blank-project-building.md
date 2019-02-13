@@ -22,3 +22,11 @@ git clone https://github.com/edosedgar/stm32f0_ARM/
 ```
 cd stm32f0_ARM/labs/01_blank
 ```
+В папке содержаться следующие файлы:
+```
+├── core
+├── lib
+├── plib
+├── main.c
+└── Makefile
+```
