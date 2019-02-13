@@ -62,10 +62,49 @@ cd stm32f0_ARM/labs/01_blank
 1. Первой целью для сборки является __all__, поэтому переходим на строчку 72:
 ```makefile
 all: dirs $(PROJECT).bin $(PROJECT).asm
-``` Здесь чтобы собрать весь проект, у нас есть следующий "рецепт": собрать __dirs__, собрать __blank.bin__ и __blank.asm__ (__PROJECT__ = blank в первых строчках)
+```
+Здесь чтобы собрать весь проект, у нас есть следующий "рецепт": собрать __dirs__, собрать __blank.bin__ и __blank.asm__ (__PROJECT__ = blank в первых строчках)
 
 2. Начнем собирать __dirs__: пересоздаем папку, где будут храниться полученные файлы для дальнейшей прошивки в память микроконтроллера (__OUTPATH__ = build в первых строчках)
 ```makefile
 ${OUTPATH}:
 	mkdir -p ${OUTPATH}
+```
+3. Теперь собираем сам бинарный файл __blank.bin__ (114 строка):
+```makefile
+%.bin: %.elf
+	$(OBJCOPY) -O binary $< $@ -> arm-none-eabi-obj-copy -O binary blank.elf blank.bin
+```
+4. Оказалось чтобы собрать бинарный файл, нам необходимо собрать сначала elf файл - blank.elf (110 строка):
+```makefile
+%.elf:
+	$(LD) $(OBJS) $(LDFLAGS) -o $@
+	$(SIZE) -A $@
+```
+Линковщик берет все объектные файлы и вместе с параметрами:
+```makefile
+MCUFLAGS = -mcpu=cortex-m0 -mlittle-endian -mfloat-abi=soft -mthumb \
+           -mno-unaligned-access
+LDFLAGS = -static $(MCUFLAGS) -Wl,--start-group -lgcc -lc -lg -Wl,--end-group \
+          -Wl,--gc-sections -T core/stm32f051r8tx_mmap.ld
+```
+собирает бинарный файл (в параметрах мы просто перечисляем все основные характеристики нашего микроконтроллера, такие как линкер-скрипт, модель ядра, формат хранения данных в памяти, наличие математического сопроцессора и т.д.)
+5. Но чтобы объектные файлы объединились в бинарный необходимо наличие самих объектных файлов, а они собираются в Makefile автоматически при запросе. Таким образом если нужен файл main.o, Makefile автоматически соберет его из main.c c флагами:
+```makefile
+INC_CORE = -Icore
+INC_LIB = -Ilib
+INC_PERIPH = -Iplib
+INCLUDES += $(INC_CORE)
+INCLUDES += $(INC_LIB)
+INCLUDES += $(INC_PERIPH)
+
+DEFINES = -DSTM32 -DSTM32F0 -DSTM32F051x8 -DHEAP_SIZE=$(HEAP_SIZE)
+MCUFLAGS = -mcpu=cortex-m0 -mlittle-endian -mfloat-abi=soft -mthumb \
+           -mno-unaligned-access
+DEBUG_OPTIMIZE_FLAGS = -O0 -ggdb -gdwarf-2
+CFLAGS = -Wall -Wextra --pedantic
+CFLAGS_EXTRA = -nostartfiles -nodefaultlibs -nostdlib \
+               -fdata-sections -ffunction-sections
+
+CFLAGS += $(DEFINES) $(MCUFLAGS) $(DEBUG_OPTIMIZE_FLAGS) $(CFLAGS_EXTRA) 
 ```
