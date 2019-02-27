@@ -47,7 +47,7 @@ foo();
 Перейдем к описанию следующего региона памяти - Option Bytes. Структуру этой области можно представить на Рис. 3:
 
 <p align="center">
-  <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/bootloader.png" alt="optionbyte.png"/>
+  <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/optionbyte.png" alt="optionbyte.png"/>
 </p>
 <p align="center">
     Рис. 3. Структура конфигурационных регистров
