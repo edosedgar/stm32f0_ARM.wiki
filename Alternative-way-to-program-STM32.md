@@ -26,8 +26,15 @@ STM32F03x и STM32F05x (0x1FFF C400 на STM32F04x, 0x1FFFC800 на STM32F07x, 0
 После подключения бутлоадер ожидает данные и после установки соединения выполняет запрашиваемые операции над памятью, либо меняет Option Bytes. Для наглядности на Рис.2 предоставлен алгоритм работы бутлоадера.
 
 <p align="center">
-  <img style="width: auto; height: auto;max-width: 120px;max-height: 100px" src="https://github.com/edosedgar/stm32f0_ARM/wiki/bootloader.png" alt="bootloader.png"/>
+  <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/bootloader.png" alt="bootloader.png"/>
 </p>
 <p align="center">
     Рис. 1. Алгоритм работы бутлоадера
 </p>
+
+Стоит заметить, что попасть в бутлоадер можно и обычным переходом в соответствующую область памяти (обычный JUMP):
+
+```C
+void (*foo)(void) = 0x1FFFEC00;
+foo();
+```
