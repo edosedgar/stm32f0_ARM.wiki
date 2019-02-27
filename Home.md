@@ -5,7 +5,7 @@
 | # | Title <br> (link to video in rus)                     | Slides | Lab | Doc |
 |:-:|:-----------------------------------------------------:|:------:|:---:|:---:|
 | 0 | [Introduction](https://www.youtube.com/watch?v=qruwVBaNRsI&index=1&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR)| [eng](/edosedgar/stm32f0_ARM/blob/master/slides/00_Introduction.pdf)   |      |      |
-
+\
 | 1 | [Toolchain. Blank project](https://www.youtube.com/watch?v=eMGKPx5rwMI&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=2) | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/01_ToolchainAndTemplate.pdf) | [blank](/edosedgar/stm32f0_ARM/blob/master/labs/01_blank) | [Toolchain installation guide](https://github.com/edosedgar/stm32f0_ARM/wiki/Toolchain-installation), <br> [Blank project building](https://github.com/edosedgar/stm32f0_ARM/wiki/Blank-project-building) |
 
 | 2 | [Core. Memory map](https://www.youtube.com/watch?v=z8AqQY_WKKo&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/02_Core.Memory_map.pdf)   |      |   Alternative way to program STM32, <br>Flash memory in a nutshell <br> (see [here](https://github.com/edosedgar/stm32f0_ARM/wiki#appendix-or-out-of-scope-topics)) |
