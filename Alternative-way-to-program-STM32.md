@@ -4,5 +4,5 @@ _Авторы: Казиахмедов Эдгар, Молодцов Владис�
 
 Как было замечено на лекции при старте микроконтроллер выбирает область, которая будет отображена в начальную область памяти с адресом 0x00000000.
 <p align="center">
-  <img src="https://github.com/waldyr/Sublime-Installer/blob/master/sublime_text.png?raw=true" alt="Sublime's custom image"/>
+  <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/boot_map.png" alt="Sublime's custom image"/>
 </p>
