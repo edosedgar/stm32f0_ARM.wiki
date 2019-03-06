@@ -175,4 +175,9 @@ LoopFillZerobss:
 (gdb) c
 ```
 
-Микроконтроллер попал в код функции **main**.
+Микроконтроллер попал в код функции **main**:
+
+<p align="center">
+  <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/gdb-main.png" alt="gdb-main.png"/>
+  Рис. 3. Функция main
+</p>
