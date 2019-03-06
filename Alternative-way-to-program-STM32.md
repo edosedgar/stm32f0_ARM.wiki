@@ -122,4 +122,4 @@ sudo stm32flash -w dump.bin -v -g 0x0 /dev/ttyUSB0
 
 В этой статье мы рассмотрели бутлоадер, разобрались с конфигурационными байтами, а также попробовали считать и записать прошивку в память микроконтроллера альтернативным способом. Данным способ загрузки программы может пригодиться тогда, когда отсутсвует отладчик st-link, либо при прошивании готового устройства, не подразумевающего выводы под SWD интерфейс.
 
-Детальное описание программы бутлоудера можно на найти по [ссылке].(https://www.st.com/content/ccc/resource/technical/document/application_note/51/5f/03/1e/bd/9b/45/be/CD00264342.pdf/files/CD00264342.pdf/jcr:content/translations/en.CD00264342.pdf)
+Детальное описание программы бутлоудера можно на найти по [ссылке](https://www.st.com/content/ccc/resource/technical/document/application_note/51/5f/03/1e/bd/9b/45/be/CD00264342.pdf/files/CD00264342.pdf/jcr:content/translations/en.CD00264342.pdf).
