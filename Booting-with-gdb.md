@@ -181,3 +181,5 @@ LoopFillZerobss:
   <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/gdb-main.png" alt="gdb-main.png"/>
   Рис. 3. Функция main
 </p>
+
+На этом прохождение пути от самого начала до **main** подошло к концу. Дальше будет исполняться код, который вы напишите.
