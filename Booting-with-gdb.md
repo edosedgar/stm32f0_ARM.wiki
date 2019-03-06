@@ -154,5 +154,5 @@ LoopFillZerobss:
 
 <p align="center">
   <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/gdb-post.png" alt="gdb-post.png"/>
-  Рис. 1. Начальное состояние GDB
+  Рис. 2. После инициализации памяти
 </p>
