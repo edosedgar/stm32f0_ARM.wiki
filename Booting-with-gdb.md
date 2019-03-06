@@ -33,7 +33,13 @@ make gdb-server-st
 make gdb-st-util
 ```
 
-Переключитель в графический интерфейс (Ctrl-X -> Ctrl-A). После должна получиться следующая картина
+Переключитель в графический интерфейс (Ctrl-X -> Ctrl-A). Выполните:
+
+```gdb
+layout asm
+```
+
+После должна получиться следующая картина:
 
 <p align="center">
   <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/gdb-init.png" alt="gdb-init.png"/>
