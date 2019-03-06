@@ -107,6 +107,6 @@ uint32_t r1 = real_data_end;
 uint32_t r2 = data_start;
 uint32_t r3 = 0;
 
-for (r3 = 0; r3 + r0 < data_end; r3 += 4) 
+for (r3 = 0; r3 + r0 < r1; r3 += 4) 
     *(r0 +r3) = *(r2 + r3)
 ```
