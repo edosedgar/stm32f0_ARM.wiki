@@ -14,8 +14,8 @@
 | 7 | Advanced timers | [rus]() | | |
 | 8 | Real time clock <br> (RTC) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/08_RTC.pdf) | | |
 | 9 | Universal synchronous <br> asynchronous receiver <br> transmitter (USART) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/09_USART.pdf) | | |
-| 10 | Direct memory access <br> (DMA) | [rus]() | | |
-| 11 | Serial Peripheral Interface <br> (SPI) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/11_SPI.pdf) | | |
+| 10 | Direct memory <br> access (DMA) | [rus]() | | |
+| 11 | Serial Peripheral <br> Interface (SPI) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/11_SPI.pdf) | | |
 
 ## Proper documentation
 
