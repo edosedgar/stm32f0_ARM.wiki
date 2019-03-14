@@ -11,6 +11,11 @@
 | 4 | [GPIO](https://www.youtube.com/watch?v=ynBOKPnYlyY&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=5)  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/04_GPIO.pdf) | [gpio](/edosedgar/stm32f0_ARM/blob/master/labs/04_gpio) | STM32F051-specific information <br> (see [here](https://github.com/edosedgar/stm32f0_ARM/wiki#proper-documentation)) |
 | 5 | Interrupts. NVIC | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/05_Interrupts.NVIC.pdf) | [nvic](/edosedgar/stm32f0_ARM/blob/master/labs/05_nvic) | [Interrupts. Explained](https://github.com/edosedgar/stm32f0_ARM/wiki/Interrupts.-Explained) |
 | 6 | EXTI. System Timer | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/06_EXTI.System_Timer.pdf) | | |
+| 7 | Advanced timers | [rus]() | | |
+| 8 | Real time clock | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/08_RTC.pdf) | | |
+| 9 | Universal synchronous asynchronous receiver transmitter | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/09_USART.pdf) | | |
+| 10 | Direct memory access | [rus]() | | |
+| 11 | Serial Peripheral Interface | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/11_SPI.pdf) | | |
 
 ## Proper documentation
 
