@@ -12,7 +12,7 @@
 | 5 | Interrupts. NVIC | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/05_Interrupts.NVIC.pdf) | [nvic](/edosedgar/stm32f0_ARM/blob/master/labs/05_nvic) | [Interrupts. Explained](https://github.com/edosedgar/stm32f0_ARM/wiki/Interrupts.-Explained) |
 | 6 | EXTI. System Timer | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/06_EXTI.System_Timer.pdf) | | |
 | 7 | Advanced timers | [rus]() | | |
-| 8 | Real time clock <br> (RTC) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/08_RTC.pdf) | | |
+| 8 | Real time clock (RTC) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/08_RTC.pdf) | | |
 | 9 | Universal synchronous <br> asynchronous receiver <br> transmitter (USART) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/09_USART.pdf) | | |
 | 10 | Direct memory <br> access (DMA) | [rus]() | | |
 | 11 | Serial Peripheral <br> Interface (SPI) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/11_SPI.pdf) | | |
