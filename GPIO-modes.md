@@ -44,7 +44,7 @@ LL_GPIO_SetPinMode(GPIOC, LL_GPIO_PIN_8, LL_GPIO_MODE_OUTPUT);
 
 **ACHTUNG**: перед работой с любой периферией необходимо подать на нее тактирование, а иначе ничего никогда не заработает, в данном случае:
 
-```
+```c
 LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOC);
 ```
 
