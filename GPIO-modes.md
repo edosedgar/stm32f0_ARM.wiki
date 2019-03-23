@@ -42,4 +42,16 @@
 LL_GPIO_SetPinMode(GPIOC, LL_GPIO_PIN_8, LL_GPIO_MODE_OUTPUT);
 ```
 
-**ACHTUNG**: перед работой с любой периферией необходимо подать на нее тактирование, а иначе ничего никогда не заработает
+**ACHTUNG**: перед работой с любой периферией необходимо подать на нее тактирование, а иначе ничего никогда не заработает, в данном случае:
+
+```
+LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOC);
+```
+
+Теперь рассмотрим два режима работы выходного драйвера: PushPull (двухтактный), OpenDrain (с открытым стоком).
+На схеме устройства оба режима будут выглядеть образом:
+
+<p align="center">
+  <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/opendrain.png" alt="opendrain.png"/>
+  Рис. 3. Режим OpenDrain
+</p>
