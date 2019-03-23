@@ -52,6 +52,7 @@ LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOC);
 На схеме устройства оба режима будут выглядеть следующим образом:
 
 <p align="center">
+
   <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/pushpull.png" alt="pushpull.png"/>
   Рис. 3. Режим PushPull
   <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/opendrain.png" alt="opendrain.png"/>
