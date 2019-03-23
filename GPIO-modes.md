@@ -54,3 +54,7 @@ LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOC);
 <p align="center">
   <img width="600" src="https://github.com/edosedgar/stm32f0_ARM/wiki/pushpull.png" alt="pushpull.png"/>
 <p align="center">Рис. 3. Режим PushPull<p align="center">
+
+<p align="center">
+  <img width="600" src="https://github.com/edosedgar/stm32f0_ARM/wiki/opendrain.png" alt="opendrain.png"/>
+<p align="center">Рис. 4. Режим OpenDrain<p align="center">
