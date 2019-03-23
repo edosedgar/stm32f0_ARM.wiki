@@ -78,5 +78,5 @@ LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOC);
 <p align="center">Рис. 6. Логическая единица OpenDrain <p align="center">
 
 <p align="center">
-  <img width="600" src="https://github.com/edosedgar/stm32f0_ARM/wiki/mcu_35_od_0.png" alt="mcu_35_od_0.png"/>
-<p align="center">Рис. 6. Логический ноль OpenDrain <p align="center">
+  <img width="600" src="https://github.com/edosedgar/stm32f0_ARM/wiki/mcu_35_0.png" alt="mcu_35_0.png"/>
+<p align="center">Рис. 7. Логический ноль OpenDrain <p align="center">
