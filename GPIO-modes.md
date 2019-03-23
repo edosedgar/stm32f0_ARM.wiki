@@ -49,14 +49,15 @@ LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOC);
 ```
 
 Теперь рассмотрим два режима работы выходного драйвера: PushPull (двухтактный), OpenDrain (с открытым стоком).
-На схеме устройства оба режима будут выглядеть образом:
+На схеме устройства оба режима будут выглядеть следующим образом:
 
 <p align="center">
   <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/pushpull.png" alt="pushpull.png"/>
   Рис. 3. Режим PushPull
+  <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/opendrain.png" alt="opendrain.png"/>
+  Рис. 4. Режим OpenDrain
 </p>
 
 <p align="center">
-  <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/opendrain.png" alt="opendrain.png"/>
-  Рис. 3. Режим OpenDrain
+
 </p>
