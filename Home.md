@@ -11,7 +11,7 @@
 | 4 | [GPIO](https://www.youtube.com/watch?v=ynBOKPnYlyY&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=5)  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/04_GPIO.pdf) | [gpio](/edosedgar/stm32f0_ARM/blob/master/labs/04_gpio) | [GPIO revisited](https://github.com/edosedgar/stm32f0_ARM/wiki/GPIO-revisited) |
 | 5 | [Interrupts. NVIC](https://www.youtube.com/watch?v=UZAuIxD40aA&index=6&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/05_Interrupts.NVIC.pdf) | [nvic](/edosedgar/stm32f0_ARM/blob/master/labs/05_nvic) | [Interrupts. Explained](https://github.com/edosedgar/stm32f0_ARM/wiki/Interrupts.-Explained) |
 | 6 | EXTI. System Timer | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/06_EXTI.System_Timer.pdf) | | |
-| 7 | Advanced timers. Part 1 | [rus]() | | |
+| 7 | Advanced timers 1 | [rus]() | | |
 | 8 | Real time clock (RTC) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/08_RTC.pdf) | [rtc](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/08_rtc) | |
 | 9 | Universal synchronous <br> asynchronous receiver <br> transmitter (USART) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/09_USART.pdf) | | |
 | 10 | Direct memory <br> access (DMA) | [rus]() | | |
