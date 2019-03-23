@@ -84,5 +84,5 @@ LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOC);
 В следующем примере рассмотрим такую задачу: необходимо подключить несколько выходов с `N` микроконтроллеров и подать их на **один** вход `N+1` микроконтроллера. Положим `N=2`:
 
 <p align="center">
-  <img width="600" src="https://github.com/edosedgar/stm32f0_ARM/wiki/mcu_35_0.png" alt="od_2.png"/>
+  <img width="600" src="https://github.com/edosedgar/stm32f0_ARM/wiki/od_2.png" alt="od_2.png"/>
 <p align="center">Рис. 8. Подключение трех МК <p align="center"> 
