@@ -15,8 +15,8 @@
 | 8 | Advanced timers 2 | [rus]() | [timers_encoder](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/07_timers_enc) <br> [timers_pwm_sound]() | |
 | 9 | Universal synchronous <br> asynchronous receiver <br> transmitter (USART) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/10_USART.pdf) | [usart_terminal]() | |
 | 10 | Direct memory <br> access (DMA) | [rus]() | | |
-| 11 | Real time clock (RTC) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/09_RTC.pdf) | [rtc_alert](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/12_rtc) <br> [rtc_backup]() | |
-| 12 | I2C | [rus]() | [i2c_display]() <br> [i2c_eeprom]() | |
+| 11 | Real time clock (RTC) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/09_RTC.pdf) | [rtc_alert](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/12_rtc) <br> [rtc_backup_regs]() | |
+| 12 | I2C | [rus]() | [i2c_display]() <br> [i2c_ext_eeprom]() | |
 | 13 | Serial Peripheral <br> Interface (SPI) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/12_SPI.pdf) | [spi_shift_reg]() | |
 | 14 | DAC & ADC | [rus]() | | |
 
