@@ -22,12 +22,12 @@
 
 ## Proper documentation
 
-- The full details of the instruction set, programmer's model, and other topics (detailed) [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/armv6m_arm.pdf)
-- Cortex-M0 programmer's model, instruction details and general information about the architecture [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_gug.pdf)
-- The timing information of the processor core, and implementation-related information [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_trm.pdf)
-- STMicroelectronics version of Cortex-M0 core [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/smt32f0_pm.pdf)
-- General description of peripherals within chip  [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0xx_rm.pdf)
-- STM32F051-specific information (like pinout) [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f051_family.pdf)
-- STM32F0Discovery description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0discovery.pdf)
-- Low Layer library description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_ll.pdf)
-- GDB commands cheat-sheet [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/GDB_commands.pdf)
+1. The full details of the instruction set, programmer's model, and other topics (detailed) [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/armv6m_arm.pdf)
+2. Cortex-M0 programmer's model, instruction details and general information about the architecture [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_gug.pdf)
+3. The timing information of the processor core, and implementation-related information [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_trm.pdf)
+4. STMicroelectronics version of Cortex-M0 core [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/smt32f0_pm.pdf)
+5. General description of peripherals within chip  [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0xx_rm.pdf)
+6. STM32F051-specific information (like pinout) [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f051_family.pdf)
+7. STM32F0Discovery description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/stm32f0discovery.pdf)
+8. Low Layer library description [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_ll.pdf)
+9. GDB commands cheat-sheet [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/GDB_commands.pdf)
