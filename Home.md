@@ -14,7 +14,7 @@
 | 7 | Advanced timers 1 | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/07_Timers._Part_1.pdf) | [timers_basics](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/07_timers_counter) <br> [timers_freq_meter](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/07_timers_inp_capture) | |
 | 8 | Advanced timers 2 | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/08_Timers._Part_2.pdf) | [timers_encoder](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/07_timers_enc) <br> [timers_pwm_sound](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/07_timers_pwm) | |
 | 9 | Universal synchronous <br> asynchronous receiver <br> transmitter (USART) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/09_USART.pdf) | [usart_terminal]() | |
-| 10 | Direct memory <br> access (DMA) | rus | | |
+| 10 | Direct memory <br> access (DMA) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/10_DMA.pdf) | | |
 | 11 | Real time clock (RTC) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/11_RTC.pdf) | [rtc_alert](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/12_rtc) <br> [rtc_backup_regs]() | |
 | 12 | I2C | rus | [i2c_oled_display]() <br> [i2c_ext_eeprom]() | |
 | 13 | Serial Peripheral <br> Interface (SPI) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/13_SPI.pdf) | [spi_shift_reg]() | |
