@@ -1,5 +1,3 @@
-# Introduction to embedded programming on STM32
-
 ## Table of content
 
 | # | Title <br> (link to video in rus)                     | Slides | Lab | Ad hoc articles |
