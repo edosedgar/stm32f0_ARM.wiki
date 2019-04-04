@@ -30,7 +30,7 @@ Y = (а*Х+b) mod m
 РСЛОС состоит из двух основных частей: самого сдвигового регистра и обратной связи. Следующий сгенерированный бит определяется как линейная комбинация, или просто битовая сумма, XOR, нескольких бит в определённых позициях самого регистра.
 
 <p align="center">
-  <img width="500" src="https://github.com/MolVlad/manuals/blob/master/unnamed.gif" alt="unnamed.gif"/>
+  <img width="500" src="https://raw.githubusercontent.com/wiki/edosedgar/stm32f0_ARM/unnamed.gif" alt="unnamed.gif"/>
 
 </p>
 <p align="center"> Рис. 1. Принцип работы РСЛОС <p align="center">
