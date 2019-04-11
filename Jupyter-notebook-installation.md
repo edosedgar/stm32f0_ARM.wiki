@@ -32,7 +32,7 @@ _Автор: Казиахмедов Эдгар_
   <img width="500" src="https://raw.githubusercontent.com/wiki/edosedgar/stm32f0_ARM/uart_adapter.jpg" alt="uart_adapter.jpg"/>
 
 </p>
-<p align="center"> Рис. 1. Преобразователь USB<->UART <p align="center">
+<p align="center"> Рис. 1. Преобразователь USB\<-\>UART <p align="center">
 
 Теперь напишем три простые функции-обертки, которые будут использоваться для работы с конвертером: `serial_init`, `serial_recv` и `serial_send`.
 
