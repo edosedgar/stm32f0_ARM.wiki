@@ -33,7 +33,7 @@ STM32F03x и STM32F05x (0x1FFF C400 на STM32F04x, 0x1FFFC800 на STM32F07x, 0
   <img src="https://github.com/edosedgar/stm32f0_ARM/wiki/bootloader.png" alt="bootloader.png"/>
 </p>
 <p align="center">
-    Рис. 1. Алгоритм работы бутлоадера
+    Рис. 2. Алгоритм работы бутлоадера
 </p>
 
 Стоит заметить, что попасть в бутлоадер можно и обычным переходом в соответствующую область памяти (обычный JUMP):
