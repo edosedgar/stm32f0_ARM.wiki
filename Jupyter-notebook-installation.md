@@ -26,6 +26,8 @@ _Автор: Казиахмедов Эдгар_
 
 ```python -m pip install pyserial```
 
+Подробную информацию о библиотеке PySerial можно найти по [ссылке](https://pyserial.readthedocs.io/en/latest/index.html)
+
 Для работы с модулем USART в МК предлагается использовать преобразователь USB<->UART (здесь именно UART, а не USART), который эмулирует COM-порт. На рисунке представлен его внешний вид.
 
 <p align="center">
@@ -43,22 +45,30 @@ import serial
 def serial_init():
     dev = serial.Serial(
         # Здесь указывается устройство, с которым будет производится работа
-        # ttyUSBx - для Linux
+        # /dev/ttyUSBx - для Linux
         # /dev/tty.SLAB_USBtoUART - для MacOS
         port='/dev/ttyUSB0', 
+        # Скорость передачи
         baudrate=9600,
+        # Использование бита четности
         parity=serial.PARITY_NONE,
+        # Длина стоп-бита
         stopbits=serial.STOPBITS_ONE,
+        # Длина пакета
         bytesize=serial.EIGHTBITS,
+        # Максимальное время ожидания устройства
         timeout=0.1
     )
     return dev
 
 def serial_recv(dev):
+    # Для простоты макс. кол-во символов для чтения - 255. Время ожидания - 0.1
+    # decode необходим для конвертирования набора полученных байтов в строку
     string = dev.read(255).decode()
 
 def serial_send(dev, string):
-    dev.write(string.decode())
+    # encode конвертирует строку в кодировке utf-8 в набор байтов 
+    dev.write(string.encode('utf-8'))
 ```
 
 Для проверки работоспособности данного кода проще всего замкнуть TXD и RXD у преобразователя и вызвать написанные функции ниже в том же файле:
