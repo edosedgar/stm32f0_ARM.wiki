@@ -29,7 +29,7 @@ _Автор: Казиахмедов Эдгар_
 В последующих примерах нам может понадобится визуализировать данные. Для этих целей будет удобно установить Jupyter Notebook, это некоторая интерактивная командная оболочка, которая умеет хранить не только код, но и другие элементы (например, результат работы программы, различные графики):
 
 <p align="center">
-  <img width="500" src="https://raw.githubusercontent.com/wiki/edosedgar/stm32f0_ARM/ipython.png" alt="ipython.png"/>
+  <img width="800" src="https://raw.githubusercontent.com/wiki/edosedgar/stm32f0_ARM/ipython.png" alt="ipython.png"/>
 
 </p>
 <p align="center"> Рис. 1. Интерфейс Jupyter Notebook (credits: Wikipedia) <p align="center">
