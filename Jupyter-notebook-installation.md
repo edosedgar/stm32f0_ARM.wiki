@@ -40,6 +40,19 @@ _Автор: Казиахмедов Эдгар_
 import serial
 
 def serial_init():
+    dev = serial.Serial(
+        # Здесь указывается устройство, с которым будет производится работа
+        # ttyUSBx - для Linux
+        # /dev/tty.SLAB_USBtoUART - для MacOS 
+        # Также для MacOS надо поставить дополнительный [драйвер](https://www.silabs.com/documents/public/software/Mac_OSX_VCP_Driver.zip)
+        port='/dev/ttyUSB0', 
+        baudrate=9600,
+        parity=serial.PARITY_NONE,
+        stopbits=serial.STOPBITS_ONE,
+        bytesize=serial.EIGHTBITS,
+        timeout=0.1
+    )
+    return dev
 
 def serial_recv():
 
