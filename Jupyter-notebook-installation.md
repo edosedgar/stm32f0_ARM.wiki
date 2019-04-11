@@ -26,7 +26,7 @@ _Автор: Казиахмедов Эдгар_
 
 ```python -m pip install pyserial```
 
-Для работы с модулем USART в МК предполагается использовать преобразователь USB<->UART (здесь именно UART, а не USART), который эмулирует COM-порт. На рисунке представлен его внешний вид.
+Для работы с модулем USART в МК предлагается использовать преобразователь USB<->UART (здесь именно UART, а не USART), который эмулирует COM-порт. На рисунке представлен его внешний вид.
 
 <p align="center">
   <img width="500" src="https://raw.githubusercontent.com/wiki/edosedgar/stm32f0_ARM/uart_adapter.jpg" alt="uart_adapter.jpg"/>
