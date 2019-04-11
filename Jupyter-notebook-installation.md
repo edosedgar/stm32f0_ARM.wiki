@@ -29,7 +29,7 @@ _Автор: Казиахмедов Эдгар_
 Для работы с модулем USART в МК предполагается использовать преобразователь USB<->UART (здесь именно UART, а не USART), который эмулирует COM-порт. На рисунке представлен его внешний вид.
 
 <p align="center">
-  <img width="500" src="https://raw.githubusercontent.com/wiki/edosedgar/stm32f0_ARM/uart_adapter.png" alt="uart_adapter.jpg"/>
+  <img width="500" src="https://raw.githubusercontent.com/wiki/edosedgar/stm32f0_ARM/uart_adapter.jpg" alt="uart_adapter.jpg"/>
 
 </p>
 <p align="center"> Рис. 1. Преобразователь USB<->UART <p align="center">
