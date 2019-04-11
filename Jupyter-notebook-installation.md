@@ -34,17 +34,17 @@ _Автор: Казиахмедов Эдгар_
 </p>
 <p align="center"> Рис. 1. Преобразователь USB&lt;-&gt;UART <p align="center">
 
-Теперь напишем три простые функции-обертки, которые будут использоваться для работы с конвертером: `serial_init`, `serial_recv` и `serial_send`.
+Теперь напишем три простые функции-обертки (в файле uart.py), которые будут использоваться для работы с конвертером: `serial_init`, `serial_recv` и `serial_send`.
 
 ```Python
+# Подключаем необходимый модуль
 import serial
 
 def serial_init():
     dev = serial.Serial(
         # Здесь указывается устройство, с которым будет производится работа
         # ttyUSBx - для Linux
-        # /dev/tty.SLAB_USBtoUART - для MacOS 
-        # Также для MacOS надо поставить дополнительный [драйвер](https://www.silabs.com/documents/public/software/Mac_OSX_VCP_Driver.zip)
+        # /dev/tty.SLAB_USBtoUART - для MacOS
         port='/dev/ttyUSB0', 
         baudrate=9600,
         parity=serial.PARITY_NONE,
@@ -54,10 +54,30 @@ def serial_init():
     )
     return dev
 
-def serial_recv():
+def serial_recv(dev):
+    string = dev.read(255).decode()
 
-def serial_send():
+def serial_send(dev, string):
+    dev.write(string.decode())
 ```
+
+Для проверки работоспособности данного кода проще всего замкнуть TXD и RXD у преобразователя и вызвать написанные функции ниже в том же файле:
+
+```Python
+dev = serial_init()
+serial_write(dev, "Hello, world!")
+ans = serial_recv(dev)
+print(ans)
+```
+
+Запустим написанный скрипт:
+```sh
+sudo python test.py
+```
+
+После успешного выполнения будет распечатана строка `Hello, world!`.
+
+**Замечание:** стоит отметить, что для работы с преобразователем в MacOS необходимо поставить дополнительный драйвер по [ссылке](https://www.silabs.com/documents/public/software/Mac_OSX_VCP_Driver.zip)
 
 ## Установка Jupyter Notebook
 
