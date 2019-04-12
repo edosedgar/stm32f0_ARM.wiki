@@ -46,14 +46,14 @@ _Автор: Казиахмедов Эдгар_
 # Подключаем необходимый модуль
 import serial
 
-def serial_init():
+def serial_init(speed):
     dev = serial.Serial(
         # Здесь указывается устройство, с которым будет производится работа
         # /dev/ttyUSBx - для Linux
         # /dev/tty.SLAB_USBtoUART - для MacOS
         port='/dev/ttyUSB0', 
         # Скорость передачи
-        baudrate=9600,
+        baudrate=speed,
         # Использование бита четности
         parity=serial.PARITY_NONE,
         # Длина стоп-бита
@@ -79,7 +79,7 @@ def serial_send(dev, string):
 Для проверки работоспособности данного кода проще всего замкнуть TXD и RXD у преобразователя и вызвать написанные функции ниже в том же файле:
 
 ```Python
-dev = serial_init()
+dev = serial_init(9600)
 serial_send(dev, "Hello, world!")
 ans = serial_recv(dev)
 print(ans)
