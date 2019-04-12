@@ -131,7 +131,7 @@ jupyter-notebook
 </p>
 <p align="center"> Рис. 3. Окно запуска Jupyter Notebook <p align="center">
 
-Далее необходимо нажать плюс справа и выбрать `Python 3`. Далее откроется следующее окно:
+Далее необходимо нажать справа `New` и выбрать `Python 3`. Далее откроется следующее окно:
 
 <p align="center">
   <img width="800" src="https://raw.githubusercontent.com/wiki/edosedgar/stm32f0_ARM/jupyter1.png" alt="jupyter1.png"/>
