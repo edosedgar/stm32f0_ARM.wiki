@@ -173,4 +173,19 @@ plt.show()
 </p>
 <p align="center"> Рис. 5. Отрисовка графика <p align="center">
 
+## Дополнительные библиотеки
+
+Также желательно установить следующие библиотеки:
+
+```sh
+sudo apt-get install libasound-dev portaudio19-dev libportaudio2 libportaudiocpp0
+sudo apt-get install ffmpeg libav-tools
+python -m pip install pyaudio
+```
+
+```sh
+python -m pip install numpy
+python -m pip install scipy
+```
+
 Данного набора программ должно быть достаточно для последующего выполнения лабораторных работ.
