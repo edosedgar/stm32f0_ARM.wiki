@@ -21,7 +21,7 @@
 | 16 | FSM. <br> RTOS from scratch | rus | | |
 | 17 | FreeRTOS. Processes | rus | | |
 | 18 | FreeRTOS. IPC | rus | | |
-| 19 | Designing STM32 board <br> from scratch | rus | | |
+| 19 | Designing STM32 <br> board from scratch | rus | | |
 | 20 | Other libraries overview. <br> libopencm3 | rus | | |
 
 ## Proper documentation
