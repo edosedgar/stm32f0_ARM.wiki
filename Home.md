@@ -17,6 +17,12 @@
 | 12 | [I2C](https://www.youtube.com/watch?v=tihKsfD0ASM&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=13) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/12_I2C.pdf) | [i2c_oled_display](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/12_i2c_oled_display) <br> [i2c_ext_eeprom]() | [SSD1306 driver tutorial](https://github.com/edosedgar/stm32f0_ARM/wiki/SSD1306-driver-tutorial) |
 | 13 | [Serial Peripheral <br> Interface (SPI)](https://www.youtube.com/watch?v=YVY8bGyaxyQ&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=14) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/13_SPI.pdf) | [spi_shift_reg]() | |
 | 14 | DAC & ADC | rus | | |
+| 15 | Low power mode | rus | | |
+| 16 | Finite state machine. <br> RTOS from scratch | rus | | |
+| 17 | FreeRTOS. Processes | rus | | |
+| 18 | FreeRTOS. Interprocess communication | rus | | |
+| 19 | Designing STM32 board <br> from scratch | rus | | |
+| 20 | Other libraries overview. <br> libopencm3 | rus | | |
 
 ## Proper documentation
 
