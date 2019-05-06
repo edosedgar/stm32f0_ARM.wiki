@@ -15,7 +15,7 @@
 | 10 | [Direct memory <br> access (DMA)](https://www.youtube.com/watch?v=s3IZp51MYaY&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=11) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/10_DMA.pdf) | | |
 | 11 | [Real time clock (RTC)](https://www.youtube.com/watch?v=_slIkjV81JY&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=12) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/11_RTC.pdf) | [rtc_alert](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/11_rtc_alert) <br> [rtc_backup_regs]() | |
 | 12 | [I2C](https://www.youtube.com/watch?v=tihKsfD0ASM&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=13) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/12_I2C.pdf) | [i2c_oled_display](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/12_i2c_oled_display) <br> [i2c_ext_eeprom]() | [SSD1306 driver tutorial](https://github.com/edosedgar/stm32f0_ARM/wiki/SSD1306-driver-tutorial) |
-| 13 | [Serial Peripheral <br> Interface (SPI)](https://www.youtube.com/watch?v=YVY8bGyaxyQ&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=14) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/13_SPI.pdf) | [spi_shift_reg]() | |
+| 13 | [Serial Peripheral <br> Interface (SPI)](https://www.youtube.com/watch?v=YVY8bGyaxyQ&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=14) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/13_SPI.pdf) | [spi_shift_reg](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/13_spi_shift_reg) | |
 | 14 | ADC & DAC | rus | | |
 | 15 | Low power mode | rus | | |
 | 16 | FSM. <br> RTOS from scratch | rus | | |
