@@ -18,7 +18,7 @@
 | 13 | [Serial Peripheral <br> Interface (SPI)](https://www.youtube.com/watch?v=YVY8bGyaxyQ&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=14) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/13_SPI.pdf) | [spi_shift_reg](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/13_spi_shift_reg) | |
 | 14 | ADC & DAC | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/14_ADC_DAC.pdf) | [adc_temp](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/14_adc_temp) <br> [dac](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/14_dac) | |
 | 15 | Low power mode | rus | | |
-| 16 | FSM. <br> RTOS from scratch | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/16_FSM_OS.pdf) | | |
+| 16 | FSM. <br> RTOS from scratch | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/16_FSM_OS.pdf) | [fsm_basic](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/16_fsm) | |
 | 17 | FreeRTOS. Processes | rus | | |
 | 18 | FreeRTOS. IPC | rus | | |
 | 19 | Designing STM32 <br> board from scratch | rus | | |
