@@ -8,7 +8,7 @@
 
 3. Скачиваем файл MDK529. 
 
-4.Далее следуем инструкциям по установке.
+4. Далее следуем инструкциям по установке.
 
 ![](https://cdn1.savepice.ru/uploads/2020/4/21/1d1fce57ff41fe91a044b81f16156f29-full.png)
 
@@ -17,13 +17,32 @@
 1. Скачать программу CubeMX с официального сайта STMicroelectronics https://www.st.com/en/development-tools/stm32cubemx.html
 ![](https://cdn1.savepice.ru/uploads/2020/4/21/a3af6b4ffb30fd4fa52ce9f50a7cc8e5-full.png)
 
-2. Установить CubeMX
-
-3. Открыть CubeMX. Выбрать опцию "I need to" -> "Access to board selector"
+2. Установить CubeMX. Открыть CubeMX. Выбрать опцию "I need to" -> "Access to board selector"
 ![](https://cdn1.savepice.ru/uploads/2020/4/21/aeb33c3f4de7cd4ae26ee0f1c0cd55eb-full.png)
 
-4. В открывшемся окне нужно выбрать плату, с которой мы работаем (STM32F0Discovery):
+3. В открывшемся окне нужно выбрать плату, с которой мы работаем (STM32F0Discovery):
 
 ![](https://cdn1.savepice.ru/uploads/2020/4/21/ebfa73dc61499ec7bd9e23b454a8b2a2-full.png)
+
+4. Выбираем "Start project". Инициализируем периферию в "Default mode". Переходим во вкладку "Project manager". Задаем имя проекта. В поле "Toolchain\IDE" выбираем "MDK-ARM".
+![](https://cdn1.savepice.ru/uploads/2020/4/21/550e25bbcecdafb01b89281a8ddd6320-full.png)
+
+5. Переходим во вкладку "Code generator". Выбираем опцию "Copy only the necessary library files". Иначе наш проект будет содержать большое количество библиотек, которые скорее всего не будут использованы (также увеличится вес проекта). Нажимаем "Generate code".
+![](https://cdn1.savepice.ru/uploads/2020/4/21/c03d7084e9f7e0a2b05d335b3894dff1-full.png)
+
+После этого уже можно открывать проект в Keil.
+
+6. Теперь нужно заменить файл `main.c` в папке `Src` на соответствующий файл из текущего репозитория. Также необходимо перенести используемые библиотеки из папки `lib` в папки `Src` и `Inc` (кроме файла `system_handlers` - это важно!).
+
+
+7. Добавляем библиотеки в проект. Для этого открываем "File extensions, books and environment" на верхней панели. В секции "Groups" выбираем Application/User. В секции "Files" выбираем "Add files" и добавляем нужные файлы. После этого все готово к работе.
+![](https://cdn1.savepice.ru/uploads/2020/4/21/bdf4834355259605d70e8880806c89b6-full.png)
+
+Однако у данного подхода есть свои нюансы. Нужно быть готовым к тому, что код, компилирующийся в с помощью средств, описанных в предыдущей статье, не будет компилироваться в Keil. Это связано с тем, что по умолчанию Keil использует другой компилятор. Более подробное рассмотрение данного вопроса выходит за рамки данного туториала.
+
+
+
+
+ 
 
 
