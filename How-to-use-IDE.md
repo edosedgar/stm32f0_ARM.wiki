@@ -2,7 +2,7 @@
 
 Переходим по ссылке https://www.keil.com/demo/eval/arm.htm.
 
-![](https://ibb.co/LPsLLHF)
+![]([URL=http://perfetto-furniture.com][IMG]https://cdn1.savepice.ru/uploads/2020/4/21/cf08943f235fb76eee12e17d035d5b53-full.png[/IMG][/URL] [URL=https://savepice.ru/]фото ру[/URL])
 
 Вводим требуемую информацию, скачиваем файл MDK529. Далее следуем инструкциям по установке.
 
