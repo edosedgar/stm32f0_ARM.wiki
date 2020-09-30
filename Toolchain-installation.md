@@ -89,7 +89,7 @@ Give permission to execute the script:
 chmod +x ./integrate_arm_gcc.sh
 ```
 
-Then run the script with **sudo** putting the path to tar archive. Here is an example:
+Then run the script with **sudo** putting the path to tar archive as an argument. Here is an example:
 
 ```
 sudo ./integrate_arm_gcc.sh ./gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2
