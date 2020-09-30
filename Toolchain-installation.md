@@ -83,7 +83,7 @@ done
 echo "Done!"
 ```
 
-The give permission to execute the script:
+Give permission to execute the script:
 
 ```
 chmod +x ./integrate_arm_gcc.sh
