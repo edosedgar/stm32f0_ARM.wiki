@@ -83,6 +83,12 @@ done
 echo "Done!"
 ```
 
+The give permission to execute the script:
+
+```
+chmod +x ./integrate_arm_gcc.sh
+```
+
 Then run the script with **sudo** putting the path to tar archive. Here is an example:
 
 ```
