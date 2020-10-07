@@ -167,7 +167,7 @@ Every thing can be built from the top of directory:
 ```
 cd stlink
 make
-cd build/Release
+cd build/Release/lib
 ```
 
 To install it run the following command with root permission:
