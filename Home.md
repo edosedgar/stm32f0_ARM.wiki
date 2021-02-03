@@ -1,9 +1,9 @@
-## Course program
+## Course program ([previous version](https://github.com/edosedgar/stm32f0_ARM/wiki/Home\ Legacy.md))
 
 | # | Lecture (in rus)                                      | Slides | Labs | Extra materials |
 |:-:|:-----------------------------------------------------:|:------:|:---:|:---:|
 |  | [Introduction. <br>](https://www.youtube.com/watch?v=qruwVBaNRsI&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=2)  |[eng](/edosedgar/stm32f0_ARM/blob/master/slides/00_Introduction.pdf) | | [Toolchain installation guide](https://github.com/edosedgar/stm32f0_ARM/wiki/Toolchain-installation) |
-| <center> Main system </center> |
+| Main system |
 | 1 | [Toolchain. Blank project](https://www.youtube.com/watch?v=eMGKPx5rwMI&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=2)  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/01_ToolchainAndTemplate.pdf) | [blank](/edosedgar/stm32f0_ARM/blob/master/labs/01_blank) | [Blank project building](https://github.com/edosedgar/stm32f0_ARM/wiki/Blank-project-building)|
 | 2 | [NVIC](https://www.youtube.com/watch?v=UZAuIxD40aA&index=6&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR)  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/04_GPIO.pdf) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/05_Interrupts.NVIC.pdf) | [nvic](/edosedgar/stm32f0_ARM/blob/master/labs/05_nvic)  |
 | 3 | [Memory map](https://www.youtube.com/watch?v=z8AqQY_WKKo&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/02_Core.Memory_map.pdf)   |   [boot_gdb](https://github.com/edosedgar/stm32f0_ARM/wiki/Booting-with-gdb)  |   [Alternative way to program STM32](https://github.com/edosedgar/stm32f0_ARM/wiki/Alternative-way-to-program-STM32) |
