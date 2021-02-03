@@ -22,7 +22,7 @@
 | 17 | [FreeRTOS. <br> Processes](https://www.youtube.com/watch?v=1mz0zK0beT4&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/17_FreeRTOS_scheduler.pdf) | | |
 | 18 | [FreeRTOS. <br> IPC](https://www.youtube.com/watch?v=tKg_iODVtS8&t=2s&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/18_FREERTOS_IPC.pdf) | | |
 | 19 | [Designing STM32 <br> board from scratch](https://www.youtube.com/watch?v=ll8aRYekGlY&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/19_PCB.pdf) | | |
-| 20 | [Libraries overview. <br> libopencm3](https://www.youtube.com/watch?v=MV67lL2_TxE&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/20_LIBRARIES.pdf) | | |
+| 20 | [Libraries overview. <br> libopencm3](https://www.youtube.com/watch?v=MV67lL2_TxE&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/20_LIBRARIES.pdf) | [libopencm3_ex](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/20_libopencm3) | |
 
 ## Links to the main docs
 

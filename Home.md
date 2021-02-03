@@ -1,5 +1,5 @@
 ## Course program ([previous version](https://github.com/edosedgar/stm32f0_ARM/wiki/Home-Legacy))
-If you want to contribute to the course, refer to [TODO tasks]() section.
+If you want to contribute to the course, refer to [TODO tasks](https://github.com/edosedgar/stm32f0_ARM/wiki/TODO-Tasks) section.
 
 | # | Lecture (in rus)                                      | Slides | Labs | Extra materials |
 |:-:|:-----------------------------------------------------:|:------:|:---:|:---:|
@@ -27,7 +27,7 @@ If you want to contribute to the course, refer to [TODO tasks]() section.
 | 17 |[Real time clock (RTC)](https://www.youtube.com/watch?v=_slIkjV81JY&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=12) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/11_RTC.pdf) | [rtc_alert](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/11_rtc_alert) <br> [rtc_backup_regs]() | |
 | 18 | [ADC <br> & DAC](https://www.youtube.com/watch?v=_fCVWvL6Eq8&t=1s&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=14) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/14_ADC_DAC.pdf) | [adc_temp](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/14_adc_temp) <br> [dac](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/14_dac) | |
 | 19 | [Designing STM32 <br> board from scratch](https://www.youtube.com/watch?v=ll8aRYekGlY&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/19_PCB.pdf) | | |
-| 20 | [Libraries overview. <br> libopencm3](https://www.youtube.com/watch?v=MV67lL2_TxE&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/20_LIBRARIES.pdf) | | |
+| 20 | [Libraries overview. <br> libopencm3](https://www.youtube.com/watch?v=MV67lL2_TxE&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/20_LIBRARIES.pdf) | [libopencm3_ex](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/20_libopencm3) | |
 
 ## Links to the main docs
 
