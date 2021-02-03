@@ -1,4 +1,7 @@
-## Course program ([previous version](https://github.com/edosedgar/stm32f0_ARM/wiki/Home\ Legacy.md))
+## Course program 
+
+For previous course program refer to [link](https://github.com/edosedgar/stm32f0_ARM/wiki/Home\ Legacy.md)
+If you want to contribute to the course, refer to [TODO tasks]() section.
 
 | # | Lecture (in rus)                                      | Slides | Labs | Extra materials |
 |:-:|:-----------------------------------------------------:|:------:|:---:|:---:|
