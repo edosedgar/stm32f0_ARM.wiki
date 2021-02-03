@@ -1,5 +1,7 @@
 ## Things to be done
 
+Upon the progress new problems will be added to the list.
+
 ### Simple problems
 
 * Refine the article ["How to use IDE"](https://github.com/edosedgar/stm32f0_ARM/wiki/How-to-use-IDE);
