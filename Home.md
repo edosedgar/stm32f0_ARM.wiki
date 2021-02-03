@@ -1,9 +1,9 @@
 ## Course program
 
-| # | Title <br> (link to video in rus)                     | Slides | Lab | Ad hoc articles |
+| # | Lecture (in rus)                                      | Slides | Labs | Extra materials |
 |:-:|:-----------------------------------------------------:|:------:|:---:|:---:|
 |  | [Introduction. <br>](https://www.youtube.com/watch?v=qruwVBaNRsI&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=2)  |[eng](/edosedgar/stm32f0_ARM/blob/master/slides/00_Introduction.pdf) | | [Toolchain installation guide](https://github.com/edosedgar/stm32f0_ARM/wiki/Toolchain-installation) |
-| Main system|
+| <center> Main system </center> |
 | 1 | [Toolchain. Blank project](https://www.youtube.com/watch?v=eMGKPx5rwMI&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=2)  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/01_ToolchainAndTemplate.pdf) | [blank](/edosedgar/stm32f0_ARM/blob/master/labs/01_blank) | [Blank project building](https://github.com/edosedgar/stm32f0_ARM/wiki/Blank-project-building)|
 | 2 | [NVIC](https://www.youtube.com/watch?v=UZAuIxD40aA&index=6&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR)  | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/04_GPIO.pdf) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/05_Interrupts.NVIC.pdf) | [nvic](/edosedgar/stm32f0_ARM/blob/master/labs/05_nvic)  |
 | 3 | [Memory map](https://www.youtube.com/watch?v=z8AqQY_WKKo&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | [rus](/edosedgar/stm32f0_ARM/blob/master/slides/02_Core.Memory_map.pdf)   |   [boot_gdb](https://github.com/edosedgar/stm32f0_ARM/wiki/Booting-with-gdb)  |   [Alternative way to program STM32](https://github.com/edosedgar/stm32f0_ARM/wiki/Alternative-way-to-program-STM32) |
@@ -15,12 +15,12 @@
 | 8 | [Serial Peripheral <br> Interface (SPI)](https://www.youtube.com/watch?v=YVY8bGyaxyQ&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=14) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/13_SPI.pdf) | [spi_shift_reg](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/13_spi_shift_reg) | |
 | 9 | [Timers 1](https://www.youtube.com/watch?v=7iBBkNumYlo&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=8) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/07_Timers._Part_1.pdf) | [timers_basics](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/07_timers_counter) <br> [timers_freq_meter](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/07_timers_inp_capture) | |
 | 10 | [Timers 2](https://www.youtube.com/watch?v=hmySSeW2ifI&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=9) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/08_Timers._Part_2.pdf) | [timers_encoder](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/08_timers_enc) <br> [timers_pwm_sound](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/08_timers_pwm) | |
-| RTOS from scratch  |
+| Real Time </br> Operating systems  |
 | 11 | [EXTI. System Timer](https://www.youtube.com/watch?v=bVaeav9mZZ0&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=7) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/06_EXTI.System_Timer.pdf) |  [exti_systick](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/06_exti_systick) | [Random stuff](https://github.com/edosedgar/stm32f0_ARM/wiki/Random-stuff) |
 | 12 | [RTOS and FSM](https://www.youtube.com/watch?v=M3r9O8hkFYU&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=13) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/16_FSM_OS.pdf) | [fsm_basic](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/16_fsm) <br> [rtos_basic](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/16_rtos_basic)  | [FSM & RTOS info](https://github.com/edosedgar/stm32f0_ARM/wiki/FSM-&-RTOS-information) |
 | 13 | [FreeRTOS. <br> IPC](https://www.youtube.com/watch?v=tKg_iODVtS8&t=2s&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | rus | | |
 | 14 | [FreeRTOS. <br> Processes](https://www.youtube.com/watch?v=1mz0zK0beT4&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | rus | | |
-| Advanced | 
+| Advanced topics | 
 | 15 | [Low power <br> mode](https://www.youtube.com/watch?v=quSfUtmWDkQ&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | rus | | |
 | 16 | [Direct memory <br> access (DMA)](https://www.youtube.com/watch?v=s3IZp51MYaY&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=11) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/10_DMA.pdf) | |
 | 17 |[Real time clock (RTC)](https://www.youtube.com/watch?v=_slIkjV81JY&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR&index=12) | [rus](https://github.com/edosedgar/stm32f0_ARM/blob/master/slides/11_RTC.pdf) | [rtc_alert](https://github.com/edosedgar/stm32f0_ARM/tree/master/labs/11_rtc_alert) <br> [rtc_backup_regs]() | |
@@ -28,7 +28,7 @@
 | 19 | [Libraries overview. <br> libopencm3](https://www.youtube.com/watch?v=MV67lL2_TxE&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | rus | | |
 | 20 | [Designing STM32 <br> board from scratch](https://www.youtube.com/watch?v=ll8aRYekGlY&index=3&list=PLhtMaaf_npBzsEQ94eGn5RnuE-VdGVObR) | rus | | |
 
-## Proper documentation
+## Links to the main docs
 
 1. The full details of the instruction set, programmer's model, and other topics (detailed) [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/armv6m_arm.pdf)
 2. Cortex-M0 programmer's model, instruction details and general information about the architecture [[pdf]](/edosedgar/stm32f0_ARM/blob/master/docs/cortex_m0_gug.pdf)
