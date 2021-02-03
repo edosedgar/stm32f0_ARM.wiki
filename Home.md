@@ -1,4 +1,4 @@
-## Course program [previous version](https://github.com/edosedgar/stm32f0_ARM/wiki/Home-Legacy.md)
+## Course program ([previous version](https://github.com/edosedgar/stm32f0_ARM/wiki/Home-Legacy))
 If you want to contribute to the course, refer to [TODO tasks]() section.
 
 | # | Lecture (in rus)                                      | Slides | Labs | Extra materials |
