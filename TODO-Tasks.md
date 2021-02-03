@@ -21,7 +21,7 @@
 
 * The lab description should be clear;
 * Avoid personal pronouns;
-* Author affilation is not included to the lab desciptions;
+* Authors are not listed in a lab desciptions;
 * The description should give a course on a written code;
 * At the end, a bunch of simple problems should be given (compulsory) and a few more advanced ones (optional);
 * Put images to docs/images.
