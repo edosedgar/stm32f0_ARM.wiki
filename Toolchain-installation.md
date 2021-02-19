@@ -48,7 +48,7 @@ sudo apt-get install gcc-arm-embedded
 
 ##### Linux (Ubuntu 20.04)
 
-The situation is a bit trickier, go to [GNU Arm Embedded Toolchain Downloads](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) website and download the latest archive with the toolchain (as of now, **gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2**). 
+The situation is a bit trickier: go to [GNU Arm Embedded Toolchain Downloads](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) website and download the latest archive with the toolchain (as of now, **gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2**). 
 
 Create the file **integrate_arm_gcc.sh** and paste the code below:
 
