@@ -110,13 +110,13 @@ brew tap ArmMbed/homebrew-formulae
 brew install arm-none-eabi-gcc
 ```
 
-If it installs correctly, doing autocomplete in the terminal like so:
+If it is installed correctly, calling autocomplete:
 
 ```
 arm-none (press tab twice)
 ```
 
-You should see something similar like:
+should yield the list of installed binaries:
 
 ```
 arm-none-eabi-addr2line   arm-none-eabi-gcc-ar      arm-none-eabi-nm
