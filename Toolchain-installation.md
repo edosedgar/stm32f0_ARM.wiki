@@ -48,9 +48,9 @@ sudo apt-get install gcc-arm-embedded
 
 ##### Linux (Ubuntu 20.04)
 
-The situation is more complicated, but there is a script to automate the process. Go to [GNU Arm Embedded Toolchain Downloads](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) website and download the latest archive with a toolchain (as of now, **gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2**). 
+The situation is a bit trickier, go to [GNU Arm Embedded Toolchain Downloads](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads) website and download the latest archive with the toolchain (as of now, **gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2**). 
 
-Create a file **integrate_arm_gcc.sh** and put the following in:
+Create the file **integrate_arm_gcc.sh** and paste the code below:
 
 ```
 #!/bin/bash
@@ -83,13 +83,13 @@ done
 echo "Done!"
 ```
 
-Give permission to execute the script:
+Make the script executable:
 
 ```
 chmod +x ./integrate_arm_gcc.sh
 ```
 
-Then run the script with **sudo** putting the path to tar archive as an argument. Here is an example:
+Then run the script with **sudo** passing the path to the tar archive as a script parameter. Here is an example:
 
 ```
 sudo ./integrate_arm_gcc.sh ./gcc-arm-none-eabi-9-2020-q2-update-x86_64-linux.tar.bz2
