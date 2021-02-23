@@ -23,8 +23,8 @@ Upon the progress new problems will be added to the list.
 
 * The lab description should be clear;
 * Avoid personal pronouns;
-* Authors are not listed in a lab desciption;
-* The description should give a course on a written code;
+* Authors are not listed in a lab description;
+* The description should discourse on a written code;
 * At the end, a bunch of simple problems should be given (compulsory) and a few more advanced ones (optional);
 * Put images to docs/images.
 
