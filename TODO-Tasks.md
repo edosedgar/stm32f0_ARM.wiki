@@ -26,4 +26,4 @@ Upon the progress new problems will be added to the list.
 * At the end, a bunch of simple problems should be given (compulsory) and a few more advanced ones (optional);
 * Put images to docs/images.
 
-Should any questions on the materials, feel free to contact me.
+Should any questions arise on the materials, feel free to contact me.
